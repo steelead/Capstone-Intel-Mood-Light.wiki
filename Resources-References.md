@@ -1,0 +1,1 @@
+[Arduino Body Weight Scale](http://stevep.xyz/2014/10/hacking-bathroom-scales-with-an-arduino-the-easy-way/)

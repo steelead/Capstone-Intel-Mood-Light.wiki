@@ -4,3 +4,4 @@
 
 ## Mood Light
 * [Mood-controlled Light](http://projectcede.org/digital-empathy/mood-controlled-light/)
+* [Twitter Mood Light](http://www.instructables.com/id/Twitter-Mood-Light-The-Worlds-Mood-in-a-Box/)

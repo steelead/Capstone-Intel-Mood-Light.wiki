@@ -1,6 +1,8 @@
 ## Weight Sensor
 * [Arduino Body Weight Scale](http://stevep.xyz/2014/10/hacking-bathroom-scales-with-an-arduino-the-easy-way/)
 * [Make your weighing scale hack using arduino and hx711](http://www.instructables.com/id/Make-your-weighing-scale-hack-using-arduino/)
+* [Digital Scale Strain Gauge Weight Sensor Video](https://www.youtube.com/watch?v=fPzUtzFJFus)
+* [Arduino Load Cell / Scale Project](http://arduinotronics.blogspot.com/2013/04/this-weeks-projects-load-cells.html)
 
 ## Mood Light
 * [Mood-controlled Light](http://projectcede.org/digital-empathy/mood-controlled-light/)

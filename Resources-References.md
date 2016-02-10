@@ -4,6 +4,8 @@
 * [Digital Scale Strain Gauge Weight Sensor Video](https://www.youtube.com/watch?v=fPzUtzFJFus)
 * [Arduino Load Cell / Scale Project](http://arduinotronics.blogspot.com/2013/04/this-weeks-projects-load-cells.html)
 * [Load Cell to Op Amp to Arduino Pic](http://s22.postimg.org/511a2z1z5/load_sensor.png)
+* [Sparkfun Getting Started with Load Cells](https://learn.sparkfun.com/tutorials/getting-started-with-load-cells)
+* [Strain Gauges](http://www.allaboutcircuits.com/textbook/direct-current/chpt-9/strain-gauges/)
 
 ## Mood Light
 * [Mood-controlled Light](http://projectcede.org/digital-empathy/mood-controlled-light/)

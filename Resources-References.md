@@ -13,3 +13,4 @@
 
 ## Arduino
 * [Persistent Storage](https://www.arduino.cc/en/Reference/EEPROM)
+* [No device found on COM ... possible fix](http://forum.arduino.cc/index.php?topic=168399#msg1279303)

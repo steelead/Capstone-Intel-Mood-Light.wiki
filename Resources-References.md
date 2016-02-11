@@ -14,3 +14,6 @@
 ## Arduino
 * [Persistent Storage](https://www.arduino.cc/en/Reference/EEPROM)
 * [No device found on COM ... possible fix](http://forum.arduino.cc/index.php?topic=168399#msg1279303)
+* [No device found on COM ... thread 2](https://forum.arduino.cc/index.php?topic=167492.0)
+* [ATmega16U2 data sheet](http://www.atmel.com/Images/doc7799.pdf)
+* [Arduino Due schematic](https://www.arduino.cc/en/uploads/Main/arduino-Due-schematic.pdf)

@@ -21,3 +21,6 @@
 
 ## LED Strip
 * [LED Strip wiring and basic code](http://www.jerome-bernard.com/blog/2013/01/12/rgb-led-strip-controlled-by-an-arduino/)
+
+## Logic Level Shifter (SN74HC125N)
+* [pin out diagram](http://us.100y.com.tw/product_jpg_original/A009082.jpg)

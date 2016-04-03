@@ -6,7 +6,7 @@
 * [Load Cell to Op Amp to Arduino Pic](http://s22.postimg.org/511a2z1z5/load_sensor.png)
 * [Sparkfun Getting Started with Load Cells](https://learn.sparkfun.com/tutorials/getting-started-with-load-cells)
 * [Strain Gauges](http://www.allaboutcircuits.com/textbook/direct-current/chpt-9/strain-gauges/)
-* [Amplifier Circuit](http://hyperphysics.phy-astr.gsu.edu/hbase/electronic/ietron/diffa2.gif)
+* [Amplifier Circuit](http://rsrelectronics.com/tips/noninvrt.gif)
 
 ## Mood Light
 * [Mood-controlled Light](http://projectcede.org/digital-empathy/mood-controlled-light/)
@@ -24,3 +24,6 @@
 
 ## Logic Level Shifter (SN74HC125N)
 * [pin out diagram](https://www.circuitspecialists.com/content/image/4918/600/74HC125N)
+
+## Op Amp (741CN)
+* [pin out diagram](http://www.talkingelectronics.com/projects/OP-AMP/images/741Pinout.gif)

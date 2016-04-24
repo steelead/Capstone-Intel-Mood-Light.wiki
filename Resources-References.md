@@ -30,4 +30,4 @@
 
 ## Voltage Regulator Pin out
 * [small datasheet](http://www.mouser.com/ds/2/149/LM78L05A-889520.pdf)
-* [big datasheet] (http://www.mouser.com/ds/2/308/MC7800-D-94905.pdfa0)
+* [big datasheet] (http://www.mouser.com/ds/2/308/MC7800-D-94905.pdf)

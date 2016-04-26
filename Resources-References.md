@@ -29,5 +29,6 @@
 * [pin out diagram](http://www.talkingelectronics.com/projects/OP-AMP/images/741Pinout.gif)
 
 ## Voltage Regulator Pin out
-* [small datasheet](http://www.mouser.com/ds/2/149/LM78L05A-889520.pdf)
-* [big datasheet] (http://www.mouser.com/ds/2/308/MC7800-D-94905.pdf)
+* [5V 100mA datasheet](http://www.mouser.com/ds/2/149/LM78L05A-889520.pdf)
+* [9V, 12V 2A datasheet] (http://www.mouser.com/ds/2/308/MC7800-D-94905.pdf)
+* [5V 2A datasheet](https://www.fairchildsemi.com/datasheets/LM/LM350.pdf)

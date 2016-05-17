@@ -33,3 +33,7 @@
 * [5V 100mA datasheet](http://www.mouser.com/ds/2/149/LM78L05A-889520.pdf)
 * [9V, 12V 2A datasheet] (http://www.mouser.com/ds/2/308/MC7800-D-94905.pdf)
 * [5V 2A datasheet](https://www.fairchildsemi.com/datasheets/LM/LM350.pdf)
+
+## User Interface
+* [Python 2.7.6](https://www.python.org/ftp/python/2.7.6/python-2.7.6.msi)
+* [pySerial Library](https://pypi.python.org/packages/any/p/pyserial/pyserial-2.7.win32.exe#md5=21555387937eeb79126cde25abee4b35)

@@ -18,7 +18,7 @@
 * [No device found on COM ... thread 2](https://forum.arduino.cc/index.php?topic=167492.0)
 * [ATmega16U2 data sheet](http://www.atmel.com/Images/doc7799.pdf)
 * [Arduino Due schematic](https://www.arduino.cc/en/uploads/Main/arduino-Due-schematic.pdf)
-* [DueFlashStorage Library](https://github.com/sebnil/DueFlashStorage/blob/master/README.md)
+* [DueFlashStorage Library](https://github.com/sebnil/DueFlashStorage)
 * [LinkedList Library](https://github.com/ivanseidel/LinkedList)
 
 ## LED Strip
